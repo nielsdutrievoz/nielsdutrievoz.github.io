@@ -3,6 +3,7 @@ en:
   nav:
     - { ref: home, label: "Home" }
     - { ref: research, label: "Research" }
+    - { ref: ar-forecast, label: "AR forecast", url: "/antarctic-ar-detection/?lang=en" }
     - { ref: publications, label: "Publications" }
     - { ref: outreach, label: "Outreach" }
     - { ref: teaching, label: "Teaching" }
@@ -33,6 +34,7 @@ fr:
   nav:
     - { ref: home, label: "Accueil" }
     - { ref: research, label: "Recherche" }
+    - { ref: ar-forecast, label: "Prévision AR", url: "/antarctic-ar-detection/?lang=fr" }
     - { ref: publications, label: "Publications" }
     - { ref: outreach, label: "Médiation" }
     - { ref: teaching, label: "Enseignement" }
