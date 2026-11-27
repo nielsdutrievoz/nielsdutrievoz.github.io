@@ -3,6 +3,9 @@ description: "Postdoctoral researcher in polar climate modelling"
 url: "https://nielsdutrievoz.github.io"
 lang: en
 
+# Visitor statistics: https://<code>.goatcounter.com
+goatcounter: nielsdutrievoz
+
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
